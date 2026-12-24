@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hermes Approval Gate Starter: exact human review before consequential agent actions.">
+  <title>Hermes Approval Gate Starter</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Hermes public starter</p>
+      <h1>Approval Gate</h1>
+      <p class="subtitle">Agents prepare work. Humans approve consequential action. Every decision leaves a record.</p>
+    </div>
+    <div class="top-actions">
+      <span class="demo-badge">Fictional data. Simulated execution.</span>
+      <button id="resetDemo" class="button ghost" type="button">Reset demo</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="metrics" aria-label="Queue summary">
+      <article><strong id="metricPending">0</strong><span>Pending gates</span></article>
+      <article><strong id="metricHeld">0</strong><span>Held</span></article>
+      <article><strong id="metricVerify">0</strong><span>Verify first</span></article>
+      <article><strong id="metricCompleted">0</strong><span>Completed</span></article>
+      <article><strong id="metricVersions">0</strong><span>Versions kept</span></article>
+      <article><strong id="metricAudit">0</strong><span>Audit events</span></article>
+    </section>
+
+    <section class="layout">
+      <aside class="panel queue-panel" aria-labelledby="queueTitle">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Operator queue</p>
+            <h2 id="queueTitle">Proposed actions</h2>
+          </div>
+          <span id="queueCount" class="count-pill"></span>
+        </div>
+        <div id="queue" class="queue"></div>
+
+        <div class="policy-box">
+          <h3>Policy</h3>
+          <p>Read and draft work can finish with logging. Send, pay, file, publish, and delete stop here first.</p>
+          <ul id="policyList"></ul>
+        </div>
+      </aside>
+
+      <section class="panel review-panel" aria-labelledby="reviewTitle">
+        <div id="review"></div>
+      </section>
+
+      <aside class="panel audit-panel" aria-labelledby="auditTitle">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Evidence</p>
+            <h2 id="auditTitle">Audit trail</h2>
+          </div>
+        </div>
+        <div id="audit" class="audit"></div>
+      </aside>
+    </section>
+
+    <section class="proof-strip" aria-label="What this proves">
+      <article>
+        <h2>Exact review</h2>
+        <p>Recipient, subject, body, sources, cost, attachments, and consequence stay on one screen before approval.</p>
+      </article>
+      <article>
+        <h2>Version discipline</h2>
+        <p>Edits create a new version. The approved text can be traced back without guessing what changed.</p>
+      </article>
+      <article>
+        <h2>No blind retry</h2>
+        <p>Unknown execution blocks retry until the operator verifies the external record.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Public starter pattern from Hermes. Private Hermes services, client data, credentials, and operating records are not included.</p>
+  </footer>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
